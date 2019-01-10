@@ -8,7 +8,7 @@ It's welcome to share your idea or discuss with me.
 This list will record some tool when process automation things.
 ###  WEB base automation 
 
-.Selenium is most important , and Robotframework can help run and report many test case.
+.Selenium is most important , and Robotframework can help run and report many test case
 .Run test platform ready for remote test job assign
 
 ###  Mobile automation
