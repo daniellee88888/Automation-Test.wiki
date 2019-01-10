@@ -8,18 +8,18 @@ It's welcome to share your idea or discuss with me.
 This list will record some tool when process automation things.
 ###  WEB base automation 
 
-.Selenium is most important , and Robotframework can help run and report many test case
-.Run test platform ready for remote test job assign
+* Selenium is most important , and Robotframework can help run and report many test case
+* Run test platform ready for remote test job assign
 
 ###  Mobile automation
 
-.Appium is for automation test tool for mobile phone.
-.Multi run test environment can help run test job at same time.
+Appium is for automation test tool for mobile phone.
+* Multi run test environment can help run test job at same time.
 
 ### API test
 
-.Restful API test agent 
-.Java API test agent
+* Restful API test agent 
+* Java API test agent
 
 
  
