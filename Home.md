@@ -13,7 +13,7 @@ This list will record some tool when process automation things.
 
 ###  Mobile automation
 
-Appium is for automation test tool for mobile phone.
+* Appium is for automation test tool for mobile phone.
 * Multi run test environment can help run test job at same time.
 
 ### API test
